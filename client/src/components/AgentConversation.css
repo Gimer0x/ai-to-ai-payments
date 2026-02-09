@@ -1,0 +1,152 @@
+.conversation-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  padding: 2.5rem;
+  max-width: 560px;
+  width: 100%;
+  text-align: center;
+}
+
+.conversation-card h2 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.conversation-card .card-description {
+  color: #4b5563;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.location-form {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.location-form input {
+  flex: 1;
+  min-width: 200px;
+  padding: 0.75rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: white;
+  color: #1a1a2e;
+}
+
+.location-form input::placeholder {
+  color: #9ca3af;
+}
+
+.location-form input:focus {
+  outline: none;
+  border-color: #a78bfa;
+  box-shadow: 0 0 0 2px rgba(167, 139, 250, 0.2);
+}
+
+.start-button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: #a78bfa;
+  color: white;
+  white-space: nowrap;
+  transition: opacity 0.2s, background 0.2s;
+}
+
+.start-button:hover {
+  opacity: 0.95;
+  background: #8b5cf6;
+}
+
+.start-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error-text {
+  color: #dc2626;
+  font-size: 0.875rem;
+  margin-top: 0.75rem;
+  text-align: center;
+}
+
+.messages-container {
+  max-height: 400px;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+  padding-right: 0.5rem;
+  text-align: left;
+}
+
+.message {
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.message.user-agent {
+  background: #f1f5f9;
+  color: #1e293b;
+  margin-left: 0;
+  margin-right: 2rem;
+}
+
+.message.weather-agent {
+  background: #ede9fe;
+  color: #4c1d95;
+  margin-left: 2rem;
+  margin-right: 0;
+}
+
+.message.system {
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+.message.payment-processing,
+.message.payment-success {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.message.payment-error,
+.message.error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.message.weather-data {
+  background: #d1fae5;
+  color: #065f46;
+  white-space: pre-wrap;
+}
+
+.new-request-button {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  background: #a78bfa;
+  color: white;
+}
+
+.new-request-button:hover {
+  background: #8b5cf6;
+}
